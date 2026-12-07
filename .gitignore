@@ -1,0 +1,5 @@
+/node_modules/
+/dist/
+*.tsbuildinfo
+
+/ELVAR_COMPLETE_SOURCE.zip
